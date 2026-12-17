@@ -1,0 +1,6 @@
+{
+  "name": "搖一搖，雪就唱歌",
+  "description": "一張 45 秒的互動聖誕雪花球卡片：輕輕搖動喚醒八音盒與飄雪，在副歌時分點亮小屋暖燈，雪落盡後露出玻璃上的祝福刻字。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
